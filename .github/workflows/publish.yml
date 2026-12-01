@@ -1,4 +1,4 @@
-name: Publish Guoyue Gongfang
+name: Publish Zhiyinfang
 on:
   push:
     branches: [main]
@@ -25,6 +25,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+      - name: Wait for Pages artifact metadata
+        run: sleep 20
       - name: Deploy independent public site
         id: deployment
         uses: actions/deploy-pages@v4

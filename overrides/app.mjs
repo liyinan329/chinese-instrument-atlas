@@ -1,5 +1,5 @@
 import {startResponsiveWorkspaces} from './responsive-workspace.mjs';
-import {mountInstrumentAtlas} from './instrument-atlas.mjs?assets=individual-patterns';
+import {mountInstrumentAtlas} from './instrument-atlas.mjs?assets=zhiyinfang-name';
 import {ScoreTechniques} from './score-techniques.mjs?v=9.0';
 import { STRINGS, noteName, frequency, fretName, midiAt, available, parseInput, solve } from './model.mjs?v=6.0';
 import { SamplePipaAudio } from './sampler.mjs?v=6.0';
@@ -48,7 +48,7 @@ function applyAtlasRoute(view){
  $$('.view').forEach(el=>el.hidden=el.id!==view+'-view');$('.intro').hidden=view!=='explore';
  if(pipa)document.body.dataset.pipaLook='dunhuang';else delete document.body.dataset.pipaLook;document.body.classList.toggle('atlas-mode',!pipa);$('#pipa-nav').hidden=!pipa;$('#header-home').hidden=!pipa;$('#pipa-breadcrumb').hidden=!pipa;
  const titles={explore:'音位与和弦',techniques:'技法库',about:'模型与资料'};
- $('#pipa-location').textContent=titles[view]||'';document.title=pipa?'琵琶 · 国乐织音坊——中国民族乐器法交互学习平台':'国乐织音坊——中国民族乐器法交互学习平台';
+ $('#pipa-location').textContent=titles[view]||'';document.title=pipa?'琵琶 · 织音坊——民族乐器交互学习平台':'织音坊——民族乐器交互学习平台';
  $$('.nav-button').forEach(el=>{const selected=el.dataset.view===view;el.classList.toggle('active',selected);if(selected)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
  $('#footer-context').textContent=pipa?'琵琶乐器法 · 指法仍需试奏':'四类乐器板块已开放 · 打击乐自由组合';
  if(!pipa){stop();soundPanel(false);scoreTech?.open(false);}else if(view==='explore'){ensureInstrument();requestAnimationFrame(()=>instrument?.resize());}

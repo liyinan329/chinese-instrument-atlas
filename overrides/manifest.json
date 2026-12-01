@@ -89,7 +89,7 @@
   },
   {
     "path": "app.mjs",
-    "sha256": "871638219cffb3ec89eef7e4312e354dbaf6bb3fe1fae80fd080c762186688ef"
+    "sha256": "b12f6516a1ec151be13e01af6082b6025eb051f5028a34159075faf269d05339"
   },
   {
     "path": "object-turntable.mjs",
@@ -333,7 +333,7 @@
   },
   {
     "path": "instrument-atlas.mjs",
-    "sha256": "1c403843468a2c278833bbe4b943af45b15e3a4e1fb572ad2074691788ea7328"
+    "sha256": "df15e025feee84d48d6ee503942742e4ffcea4d7f3f5d1afc409895efa358e4b"
   },
   {
     "path": "audio/dizi/bank.json",
@@ -573,11 +573,11 @@
   },
   {
     "path": "arranger-score.mjs",
-    "sha256": "32bffbe27652850e9ff97cb4b03530668af060f1932b1fbf0f68b56cadb1b7e7"
+    "sha256": "5fbba298c3c27a2b49ce7fbaee6ffc4be91875b98ebe5a2e271e7e7ae7d1b080"
   },
   {
     "path": "arranger-workbench.mjs",
-    "sha256": "6c0a1c4a129e16819451daf8f05ac810d084f37c19f6a86bbd44314942cc754d"
+    "sha256": "9b3b44b4b21025178a98b99f88694e43ba0364106b2b4b4f87a74cd812aec574"
   },
   {
     "path": "arranger.css",
@@ -590,5 +590,9 @@
   {
     "path": "plucked-ornament.mjs",
     "sha256": "54138222640e302305e5685c2c07155737b91c702c1a4fcc3dd16baa083eb693"
+  },
+  {
+    "path": "index.html",
+    "sha256": "e52414d26d111a5bff51ef9b13e9964488fc66a95157a98bb3d1099ca4ae6331"
   }
 ]
